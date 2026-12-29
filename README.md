@@ -28,6 +28,7 @@ When a level is solved, click **Get my config** to download its file.
 
 ### References
 - NetPractice subject (42), version 6.3
+- Wikipedia, "Sous-réseau": https://fr.wikipedia.org/wiki/Sous-réseau
 - Practice website made with Claude to learn the basics: https://apprendre-netpractice.netlify.app
 - Discussions with other 42 students
 
